@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+~$*.docx
+*.tmp
+reports/extra/
+reports/result_*.png
+reports/summary_benchmark.csv
+reports/summary_all15.csv
+reports/tong_hop_4_anh_doi_chung.png

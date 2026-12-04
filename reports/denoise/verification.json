@@ -1,0 +1,8 @@
+{
+  "fft2_rel_error": 1.3931440187037073e-17,
+  "ifft2_max_abs_error": 8.526512829121202e-14,
+  "mean_max_abs_diff": 0.0,
+  "median_interior_max_diff": 0.0,
+  "gaussian_max_abs_diff": 1.0,
+  "bilateral_mae": 0.72431875
+}
