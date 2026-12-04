@@ -454,7 +454,7 @@ def build_appendix(R: Report, data: dict):
     ])
 
     R.h(2, "Phụ lục mã nguồn và trích xuất số liệu từ cơ sở dữ liệu 700 ảnh")
-    R.p("**Liên kết kho lưu trữ GitHub:** https://github.com/your-username/Digital-Image-Processing-BTL-Image-Denoising")
+    R.p("**Liên kết kho lưu trữ GitHub:** https://github.com/Quanghuy-1611/image-denoising-spatial-frequency")
     R.p("Toàn bộ 16.800 dòng dữ liệu đo đạc của 700 ảnh được lưu đầy đủ tại `reports/denoise/summary_denoising.csv`. Bảng 4.9 trích xuất số liệu PSNR (dB) / SSIM trên kịch bản Nhiễu hỗn hợp của một số ảnh tiêu biểu phân bố đều từ tập 700 ảnh:")
 
     sample_files = [
