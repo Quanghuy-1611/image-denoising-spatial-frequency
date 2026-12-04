@@ -23,7 +23,6 @@ Bài tập lớn môn **Xử lý ảnh số (Digital Image Processing)**.
 - `src/denoising_scratch.py`: Các bộ lọc miền không gian, miền tần số, thuật toán đề xuất AIBF và chỉ số PSNR/SSIM/EPI.
 - `src/audit_algorithms.py`: Kiểm chứng số học các hàm tự cài đặt với OpenCV và NumPy.
 - `src/run_700_benchmark.py`: Chạy benchmark song song trên toàn bộ 700 ảnh.
-- `src/build_denoising_report.py`: Tự động sinh báo cáo Word (`Bao_Cao_BTL_Xu_Ly_Anh.docx`).
 - `images/`: Cơ sở dữ liệu 700 ảnh thực tế.
 - `reports/denoise/`: Bảng số liệu (`summary_denoising.csv`) và hệ thống biểu đồ đối chứng 300 DPI.
 
